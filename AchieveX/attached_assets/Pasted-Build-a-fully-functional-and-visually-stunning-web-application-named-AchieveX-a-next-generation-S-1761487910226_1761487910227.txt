@@ -1,0 +1,150 @@
+Build a fully functional and visually stunning web application named “AchieveX”, a next-generation Student Learning Dashboard with two separate dashboards — one for Students and one for Teachers.
+The project must be built with Vite + React (JavaScript ONLY, no TypeScript).
+
+The app should make people say:
+“How the hell did they even make this?!”
+
+🧩 Authentication System
+
+Single Login Page with two hardcoded credentials:
+
+👨‍🎓 Student → student@achievex.com / student123
+
+👩‍🏫 Teacher → teacher@achievex.com / teacher123
+
+Redirect after login:
+
+Student → /student/dashboard
+
+Teacher → /teacher/dashboard
+
+Use React Router DOM for:
+
+Page navigation
+
+Protected routes (block access if not logged in)
+
+Redirection between dashboards
+
+Use Context API or localStorage to save login state (so it persists after refresh).
+
+Include a logout button that clears login state and returns to the login page.
+
+🎓 Student Dashboard
+🔗 Accessible via: /student/dashboard
+
+Top Navigation Bar (No sidebar) — stylish and glowing, with smooth hover underline effects.
+
+Subpages (use React Router nested routes):
+
+My Courses — display enrolled courses, progress bars, and upcoming deadlines.
+
+Assignments — list assignments with due dates and submission status. Allow file upload for submissions.
+
+Marks & Reports — show subject-wise marks and total performance.
+➤ Include Export to PDF feature using jsPDF.
+
+Attendance — show monthly attendance percentage, graphs, and summary.
+
+Profile — editable student info (name, email, roll number, profile picture upload).
+
+Bonus Interactions:
+
+Confetti or spark animation when average grade ≥ A.
+
+“Quote of the Day” widget that changes daily.
+
+Light/Dark theme toggle.
+
+Hover feedback on every card and button (scale, glow, or tilt).
+
+Smooth fade or slide transitions between subpages.
+
+🧑‍🏫 Teacher Dashboard
+🔗 Accessible via: /teacher/dashboard
+
+Top Navigation Bar matching student dashboard aesthetics (no sidebar).
+
+Subpages (nested routes):
+
+Class Overview — list of all students, with quick performance summaries.
+
+Assignments — create, edit, or delete assignments for students.
+
+Marks Management — enter/edit student marks and
+➤ Export full class marks as PDF (jsPDF).
+
+Attendance — mark students present or absent.
+➤ On submit, save attendance records locally.
+
+Profile — editable teacher info.
+
+Bonus Interactions:
+
+Dynamic charts showing performance trends.
+
+Hover animations and micro-interactions on all clickable elements.
+
+Animated “Attendance Submitted” success popup with confetti or glow.
+
+💎 UI / UX & Visual Theme
+
+No sidebar → use Top Navbar only.
+
+Design Style: Futuristic, glassmorphism + neon gradients.
+
+Hover Effects: glowing borders, scaling cards, ripple or shadow animation.
+
+Transitions: smooth fade/slide animations between pages.
+
+Surprise Effects / Easter Eggs:
+
+Confetti burst when a student completes all assignments.
+
+Hovering over the AchieveX logo triggers a small animated “pulse”.
+
+A motivational quote or fun Easter egg appears randomly in the corner.
+
+Random background particles or glowing trails following the cursor.
+
+Theme Mode Switch: light / dark with smooth animation.
+
+Global smooth scroll and animations using Framer Motion or CSS transitions.
+
+⚙ Technical Requirements
+
+Framework: Vite + React (JavaScript only, NO TypeScript)
+
+Styling: TailwindCSS (preferred) or CSS Modules
+
+Routing: React Router DOM (v6) for multi-page navigation
+
+State Management: React Context API
+
+Data: Hardcoded JSON (no backend)
+
+PDF Export: jsPDF
+
+Animations: Framer Motion or CSS transitions
+
+Store login & attendance data in localStorage
+
+Responsive for both desktop and mobile
+
+🌈 Branding
+
+App Name: AchieveX
+
+Tagline: “Track. Learn. Excel.”
+
+Primary Colors: Electric blue, neon purple, soft gradient backgrounds
+
+Typography: Modern, rounded sans-serif
+
+Logo Animation: A glowing “X” with a small rotation or flicker animation when hovered
+
+🧠 Goal
+
+Deliver a frontend-only project that feels like a full product —
+functional routing, working authentication, PDF exports, attendance tracking, transitions, and killer UI polish —
+all built strictly in JSX JavaScript using Vite, no TypeScript, no sidebar, and top navigation only.
